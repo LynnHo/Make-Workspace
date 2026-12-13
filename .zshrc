@@ -225,8 +225,8 @@ fi
 for i in $(seq ${CONDA_SHLVL}); do mamba deactivate; done # avoid prompt not refreshed (e.g., in tmux)
 
 set_conda_timeout(){
-    conda config --set remote_connect_timeout_secs 60
-    conda config --set remote_read_timeout_secs 120
+    export CONDA_REMOTE_CONNECT_TIMEOUT_SECS=60
+    export CONDA_REMOTE_READ_TIMEOUT_SECS=120
     export PIP_TIMEOUT=120
 }
 set_conda_timeout
