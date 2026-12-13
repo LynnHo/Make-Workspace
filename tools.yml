@@ -74,9 +74,13 @@ dependencies:
   - ebooklib
   - nbconvert
   - cairosvg
+  - skia-pathops
+  - uharfbuzz
 
   # Web
   - flask
+  - playwright
+  - playwright-python
 
   # Helper
   - tldr
