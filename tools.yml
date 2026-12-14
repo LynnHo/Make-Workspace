@@ -99,6 +99,7 @@ dependencies:
   # AI
   - openai
   - scholarly
+  - bibtexparser<2
 
   - pip:
       # Document

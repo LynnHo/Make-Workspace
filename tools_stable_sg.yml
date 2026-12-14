@@ -95,6 +95,7 @@ dependencies:
   - openai
   - onnxruntime=1.26.0
   - scholarly=1.7.11
+  - bibtexparser=1.4.4
 
   - pip:
       # Document

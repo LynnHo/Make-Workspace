@@ -98,6 +98,7 @@ dependencies:
   # AI
   - openai
   - scholarly=1.7.11
+  - bibtexparser=1.4.4
 
   - pip:
       # Document
